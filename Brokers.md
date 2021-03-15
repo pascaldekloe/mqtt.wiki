@@ -3,6 +3,12 @@
 This page serves as a register for implementation specifics. Please keep the broker list in alphabetical order.
 
 
+## AWS IoT
+
+Amazon deviates from the standard on several significant [points](https://docs.aws.amazon.com/iot/latest/developerguide/mqtt.html#mqtt-differences).
+Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set to either `0` or `1`, to prevent seemingly random connection errors.
+
+
 ## EMQ X
 
 🛫 During daemon launch the `mqtt.Client` encounters `mqtt: no CONNACK: EOF`.
