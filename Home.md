@@ -1,1 +1,1 @@
-Welcome to the mqtt wiki!
+Feel welcome to contribute to the knowledge base.
