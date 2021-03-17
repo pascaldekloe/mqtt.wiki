@@ -11,7 +11,7 @@ Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set 
 
 ## EMQ X
 
-🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup shortly.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup shortly. The [issue](https://github.com/emqx/emqx/issues/4360) has been reported.
 
 
 ## Gmqtt
