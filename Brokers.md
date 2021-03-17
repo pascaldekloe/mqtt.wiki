@@ -21,9 +21,9 @@ Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set 
 
 ## HiveMQ
 
-🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup. The [issue](https://github.com/hivemq/hivemq-community-edition/issues/256) has been reported.
 
-👻 The broker sometimes drops messages from batches as small as 100 sequential messages, with “exactly once” delivery [QoS level 2].
+👻 The broker sometimes drops messages from batches as small as 100 sequential messages, with “exactly once” delivery [QoS level 2]. The [issue](https://github.com/hivemq/hivemq-community-edition/issues/255) has been reported.
 
 
 ## Mosquitto
