@@ -11,19 +11,19 @@ Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set 
 
 ## EMQ X
 
-🛫 During daemon launch the `mqtt.Client` encounters `mqtt: no CONNACK: EOF`.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup shortly.
 
 
 ## Gmqtt
 
-👻 Messages dropped with “exactly once” delivery on batches of 100 sequential messages.
+👻 The broker sometimes drops messages from batches as small as 100 sequential messages, with “exactly once” delivery [QoS level 2].
 
 
 ## HiveMQ
 
-🛫 During daemon launch the `mqtt.Client` encounters `mqtt: no CONNACK: EOF`.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup.
 
-👻 Messages dropped with “exactly once” delivery on batches of 100 sequential messages.
+👻 The broker sometimes drops messages from batches as small as 100 sequential messages, with “exactly once” delivery [QoS level 2].
 
 
 ## Mosquitto
@@ -33,8 +33,8 @@ Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set 
 
 ## VerneMQ
 
-🛫 During daemon launch the `mqtt.Client` encounters `mqtt: no CONNACK: EOF`.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup shortly.
 
-🛫 During daemon launch the `mqtt.Client` encounters `mqtt: broker failed 1 topic filters` on subscribe.
+🛫 `Subscribe` may encounter `mqtt: broker failed 1 topic filters` during daemon startup shortly.
 
-🛫 During daemon launch the mqtt.Client encounters `mqtt: broker closed the connection (EOF)` on publish.
+🛫 `Publish` may encounter `mqtt: broker closed the connection (EOF)` during daemon startup shortly.
