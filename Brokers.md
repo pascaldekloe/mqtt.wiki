@@ -11,19 +11,17 @@ Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set 
 
 ## EMQ X
 
-🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup shortly. The [issue](https://github.com/emqx/emqx/issues/4360) has been reported.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during container startup shortly. The [issue](https://github.com/emqx/emqx/issues/4360) has been reported.
 
 
 ## Gmqtt
 
-👻 The broker sometimes drops messages from batches as small as 100 sequential messages, with “exactly once” delivery [QoS level 2].
+✅ No problems were found.
 
 
 ## HiveMQ
 
-🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup. The [issue](https://github.com/hivemq/hivemq-community-edition/issues/256) has been reported.
-
-👻 The broker sometimes drops messages from batches as small as 100 sequential messages, with “exactly once” delivery [QoS level 2]. The [issue](https://github.com/hivemq/hivemq-community-edition/issues/255) has been reported.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during container startup. The [issue](https://github.com/hivemq/hivemq-community-edition/issues/256) has been reported.
 
 
 ## Mosquitto
@@ -33,7 +31,7 @@ Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set 
 
 ## VerneMQ
 
-🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during daemon startup shortly.
+🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during container startup shortly.
 
 🛫 `Subscribe` may encounter `mqtt: broker failed 1 topic filters` during daemon startup shortly.
 
