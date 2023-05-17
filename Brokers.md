@@ -36,3 +36,9 @@ Configure the `mqtt.Client` with `AtLeastOnceMax` and `ExactlyOnceMax` each set 
 🛫 `Subscribe` may encounter `mqtt: broker failed 1 topic filters` during daemon startup shortly.
 
 🛫 `Publish` may encounter `mqtt: broker closed the connection (EOF)` during daemon startup shortly.
+
+
+## VolantMQ
+
+Message order is not always preserved. The
+[issue](https://github.com/VolantMQ/volantmq/issues/185) has been reported.
