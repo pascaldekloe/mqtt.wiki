@@ -19,11 +19,14 @@ Set `AtLeastOnceMax` in `mqtt.Config` to either `0` or `1` to prevent seemingly 
 ✅ No problems were found.
 
 
-## HiveMQ
+## HMQ
 
-The server breaks conformance statement MQTT-3.2.2-1. Users may see the following error when CleanSession is set. The [issue](https://github.com/hivemq/hivemq-community-edition/issues/569) has been reported.
+The server breaks conformance statement MQTT-3.2.2-1. Users may see the following error when CleanSession is set. The [issue](https://github.com/fhmq/hmq/issues/211) has been reported.
 
     mqtt: connection reset on protocol violation by the broker: CONNACK with session-present for clean-session request
+
+
+## HiveMQ
 
 🛫 `ReadSlices` may encounter `mqtt: broker closed the connection (EOF); CONNECT not confirmed` during container startup. The [issue](https://github.com/hivemq/hivemq-community-edition/issues/256) has been reported.
 
