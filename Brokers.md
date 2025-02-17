@@ -2,6 +2,10 @@
 
 This page serves as a register for implementation specifics. Please keep the broker list in alphabetical order.
 
+## ActiveMQ
+
+✅ No problems were found.
+
 
 ## AWS IoT
 
@@ -35,6 +39,10 @@ The server breaks conformance statement MQTT-3.2.2-1. Users may see the followin
 
 ✅ No problems were found.
 
+
+## rumqttd
+
+Requires non-zero KeepAlive. The [issue](https://github.com/bytebeamio/rumqtt/issues/943) has been reported.
 
 ## VerneMQ
 
